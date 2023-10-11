@@ -106,3 +106,6 @@ Props:
   variableNames?: string[];
 })` - Specify which data is displayed for.
 * `locationLabelKey` - `string` - If specified, the location labels in the line chart would be picked from the location's metadata with the `locationLabelKey`.
+
+## Color Scheme
+See [here](../Color-Scheme).
