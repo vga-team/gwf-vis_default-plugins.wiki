@@ -8,7 +8,8 @@ Currently, the recommended way of using these plugins is through [VGA Python Hel
 It is a data provider and itself has no props to be configured.
 
 ## gwfvisdb data provider
-It is a data provider and itself has no props to be configured. It requires to have [SQLite local data provider](#sqlite-local-data-provider) loaded.
+It is a data provider and itself has no props to be configured. It requires to have [SQLite local data provider](#sqlite-local-data-provider) loaded.  
+Assume a `gwfvisdb` file is hosted at `https://my.domain/my-data.gwfvisdb`, the data source of `"gwfvisdb:https://my.domain/my-data.gwfvisdb"` would be processed with this data provider. If the local file access is enabled for the vis host, then a data source of `"gwfvisdb:file:path/to/my-data.gwfvisdb"` can be used for a file located at `path/to/my-data.gwfvisdb` relating to the selected root directory.
 
 ## Test data fetcher
 This is an internal used plugin. Do not use it.
