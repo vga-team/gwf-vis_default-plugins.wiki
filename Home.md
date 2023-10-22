@@ -1,7 +1,7 @@
 The `GWF Vis default plugins` provides a set of plugins to create VGA visualization within GWF Vis scope. 
 
 # Usage
-Currently, the recommended way of using these plugins is through [VGA Python Helper](https://github.com/vga-team/python-helper/wiki) and [GWF Vis Python Helper](https://github.com/vga-team/gwf-vis-python-helper/wiki). 
+Currently, the recommended way of using these plugins is through [VGA Python Helper](https://github.com/vga-team/py-lib/wiki) and [GWF Vis Python Helper](https://github.com/vga-team/gwf-vis_lib/wiki). 
 
 # Plugins
 ## SQLite local data provider
