@@ -39,6 +39,7 @@ Props:
     [dataSource: string]: { [variable: string]: ColorSchemeDefinition };
   }` - Specify the color scheme.
 * `pointMode` - `"pushpin" | "circle"` - Specify the way to display the points.
+* `pointSize` - `"number"` - If `pointMode` is `"circle"`, it specifies the size of the circle.
 * `geojson` - `GeoJsonObject | GeoJsonObject[] | string` - Manually set GeoJSON object.
 
 ## Contour layer
